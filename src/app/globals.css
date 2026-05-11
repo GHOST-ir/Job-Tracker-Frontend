@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Theme tokens */
+:root {
+  --bg: 12 12 14;
+  --card: 18 18 22;
+  --border: 255 255 255;
+  --text: 229 231 235;
+  --muted: 156 163 175;
+  --accent: 124 58 237;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+  min-height: 100vh;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* شیشه‌ای */
+.glass {
+  background: rgba(18, 18, 22, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+}
